@@ -1,0 +1,43 @@
+<html>
+<head>
+    <title>Site</title>
+    <link href="styles/style.css" rel="stylesheet" type="text/css" />
+    <link href="image/iconofcosmos.png">
+</head>
+<div class="All">
+    Здравствуйте! Посмотрите на список игр. Автор: The Dragon/The Dragon1/The Dragon01
+     <div class="TexTs">
+        <h1>Вот все ваши лучшие игры</h1>
+        <div class="test_drednot"><a href="https://test.drednot.io/">test.drednot.io</a>
+            <div>Статус: заброшен -- ★★★★☆</div>
+            <div>Нахождение: искал</div>
+            <div>Требование: интернет</div>
+            <div>Оценка: ★★★★☆ </div>
+        </div>
+        <div class="drednot"><a href="htpps://drednot.io/">drednot.io</a>
+            <div>Статус: частично заброшен -- ★★☆☆☆</div>
+            <div>Нахождение: искал</div>
+            <div>Требование: интернет</div>
+            <div>Оценка: ★★★★☆ </div>
+        </div>
+        <div class="sandboxels"><a href="https://sandboxels.r74n.com/">sandboxels.r74n.com</a>
+            <div>Статус: -</div>
+            <div>Нахождение: искал</div>
+            <div>Требование: интернет</div>
+            <div>Оценка: ★★★☆☆ </div>
+        </div>
+        <div class="sciencevsmagic"><a href="https://sciencevsmagic.net/eca/#18/">sciencevsmagic.net/eca/#18</a>
+            <div>Статус: -</div>
+            <div>Нахождение: искал</div>
+            <div>Требование: интернет</div>
+            <div>Оценка: ★★★☆☆ </div>
+        </div>
+        <div class="nuggetroyale"><a href="https://nuggetroyale.io/">nuggetroyale.io</a>
+            <div>Статус: частично заброшен -- ★★★☆☆</div>
+            <div>Нахождение: искал</div>
+            <div>Требование: интернет</div>
+            <div>Оценка: ★★★★★ </div>
+        </div>
+    </div>
+</div>
+</html>
